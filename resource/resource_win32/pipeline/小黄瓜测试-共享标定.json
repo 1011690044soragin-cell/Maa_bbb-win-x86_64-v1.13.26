@@ -1,0 +1,80 @@
+{
+  "小黄瓜测试-标定-1-共享-ready": {
+    "recognition": {
+      "type": "TemplateMatch",
+      "param": {
+        "roi": [
+          1178,
+          274,
+          15,
+          32
+        ],
+        "template": [
+          "cucumber-qte-observe/qte-arc-ready/003_00-00-13.472_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/004_00-00-16.066_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/005_00-00-10.237_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/005_00-00-23.240_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/006_00-00-11.691_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/006_00-00-24.694_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/007_00-00-13.400_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/012_00-00-25.094_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/013_00-00-26.348_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/019_00-00-31.984_x1180_y277_8x25.png"
+        ],
+        "threshold": [
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67
+        ],
+        "green_mask": true,
+        "method": 5
+      }
+    }
+  },
+  "小黄瓜测试-标定-2-共享-ready": {
+    "recognition": {
+      "type": "TemplateMatch",
+      "param": {
+        "roi": [
+          1180,
+          372,
+          15,
+          32
+        ],
+        "template": [
+          "cucumber-qte-observe/qte-arc-ready/003_00-00-13.472_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/004_00-00-16.066_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/005_00-00-10.237_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/005_00-00-23.240_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/006_00-00-11.691_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/006_00-00-24.694_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/007_00-00-13.400_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/012_00-00-25.094_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/013_00-00-26.348_x1180_y277_8x25.png",
+          "cucumber-qte-observe/qte-arc-ready/019_00-00-31.984_x1180_y277_8x25.png"
+        ],
+        "threshold": [
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67,
+          0.67
+        ],
+        "green_mask": true,
+        "method": 5
+      }
+    }
+  }
+}

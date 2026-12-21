@@ -1,0 +1,98 @@
+{
+  "task": [
+    {
+      "name": "小黄瓜测试",
+      "entry": "小黄瓜测试-入口",
+      "controller": [
+        "桌面端"
+      ],
+      "group": [
+        "单独运行工具"
+      ],
+      "default_check": false,
+      "option": [
+        "小黄瓜测试-QTE战斗"
+      ],
+      "description": "直接测试版：只切人/自动战斗可每轮按键（无战中 HUD/冷却检查）；默认只观察，F9 采样，F10 停止。"
+    }
+  ],
+  "option": {
+    "小黄瓜测试-QTE战斗": {
+      "type": "select",
+      "label": "QTE 模式",
+      "default_case": "只观察（不按键）",
+      "cases": [
+        {
+          "name": "只观察（不按键）",
+          "pipeline_override": {
+            "小黄瓜测试-入口": {
+              "action": {
+                "param": {
+                  "custom_action_param": {
+                    "mode": "observe"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "QTE 稳定性测试（双槽分数）",
+          "pipeline_override": {
+            "小黄瓜测试-入口": {
+              "action": {
+                "param": {
+                  "custom_action_param": {
+                    "mode": "monitor_scores"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "F9 单次采样（不按键）",
+          "pipeline_override": {
+            "小黄瓜测试-入口": {
+              "action": {
+                "param": {
+                  "custom_action_param": {
+                    "mode": "sample_once"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "QTE 只切人（不出招）",
+          "pipeline_override": {
+            "小黄瓜测试-入口": {
+              "action": {
+                "param": {
+                  "custom_action_param": {
+                    "mode": "switch_only"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "QTE 自动战斗（会按键）",
+          "pipeline_override": {
+            "小黄瓜测试-入口": {
+              "action": {
+                "param": {
+                  "custom_action_param": {
+                    "mode": "auto_battle"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
